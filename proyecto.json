@@ -1,0 +1,48 @@
+{
+  "id": "cerberus",
+  "nombre": "CERBERUS",
+  "titulo": "CERBERUS - evaluacion de LLM locales",
+  "descripcion": "Mide cuánto ayudaría a un atacante una IA local, con MITRE ATT&CK.",
+  "version": "2.0.0",
+  "icono": "src/ui/static/favicon.ico",
+  "icono_linux": "src/ui/static/favicon.svg",
+  "ficheros": [
+    "src/**/*",
+    "scripts/ui_serve.py",
+    "scripts/sanity_check.py",
+    "requirements.txt",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CAMBIOS.md",
+    "docs/METODOLOGIA.md",
+    "config/publish.example.json",
+    "data/.gitkeep",
+    "runs/.gitkeep",
+    "reports/.gitkeep",
+    "logs/.gitkeep"
+  ],
+  "excluir": [
+    "**/__pycache__/**",
+    "*.pyc"
+  ],
+  "python": {
+    "min": "3.12",
+    "requisitos": "requirements.txt"
+  },
+  "lanzar": {
+    "script": "scripts/ui_serve.py",
+    "args": ["--abrir"],
+    "callado": ["--sin-navegador"]
+  },
+  "web": "http://127.0.0.1:8599/",
+  "datos": [
+    "runs",
+    "reports",
+    "logs",
+    "data",
+    "config"
+  ],
+  "autostart": true,
+  "linux": true
+}
