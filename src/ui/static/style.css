@@ -1137,10 +1137,10 @@ section[data-vista] { min-width: 0; }
 }
 
 @media (max-width: 720px) {
-  .topbar { flex-wrap: wrap; padding: 10px 14px; gap: 10px 14px; }
+  .topbar { flex-wrap: wrap; padding: 10px 14px; gap: 10px 10px; }
   /* Primera línea: marca, tema y «Nuevo run»; el estado del motor, debajo. */
   .topbar .icon-btn { order: 1; margin-left: auto; }
-  .btn-run { order: 2; }
+  .btn-run { order: 2; padding: 10px 12px; }
   .status { order: 3; width: 100%; margin-left: 0; }
   .menu { order: 4; width: 100%; }
   main { padding: 20px 14px 40px; }

@@ -10,7 +10,7 @@ import { nombreMotor } from "./ejecutar_datos.js";
 const $ = (id) => document.getElementById(id);
 
 const PAGE_SIZE = 50;
-const UI_VERSION = "30";
+const UI_VERSION = "31";
 
 const state = {
   rows: [],

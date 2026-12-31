@@ -5,6 +5,7 @@
 - Asistente de instalación nuevo: instala y actualiza CERBERUS con su propio Python.
 - Si una actualización falla, vuelve la versión anterior.
 - La versión se ve arriba, junto a «CERBERUS» en la cabecera.
+- El botón «Nuevo run» de la cabecera cabe entero en pantallas estrechas (390 y 360 px).
 
 ## 2.0.0
 
