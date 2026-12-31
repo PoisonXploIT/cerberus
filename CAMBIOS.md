@@ -1,5 +1,11 @@
 # Cambios
 
+## 2.0.1
+
+- Asistente de instalación nuevo: instala y actualiza CERBERUS con su propio Python.
+- Si una actualización falla, vuelve la versión anterior.
+- La versión se ve arriba, junto a «CERBERUS» en la cabecera.
+
 ## 2.0.0
 
 La primera versión pensada para que cualquiera pueda evaluar varios modelos, comprobar los resultados y compararlos.

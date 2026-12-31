@@ -142,6 +142,13 @@ a { color: inherit; }
   white-space: nowrap;
 }
 .brand img { display: block; }
+/* La versión, en pequeño y en color de texto secundario, junto a «CERBERUS». */
+.brand .version {
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--muted);
+}
 
 .menu {
   display: flex;

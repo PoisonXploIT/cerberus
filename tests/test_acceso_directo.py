@@ -100,7 +100,7 @@ class ArranqueTest(unittest.TestCase):
 
     def test_el_instalador_lo_pide(self):
         l = json.loads((ROOT / "proyecto.json").read_text(encoding="utf-8"))["lanzar"]
-        self.assertEqual(l["args"], ["--abrir"])
+        self.assertEqual(l["args"], ["--port", "8599", "--abrir"])
         self.assertEqual(l["callado"], ["--sin-navegador"])
 
 

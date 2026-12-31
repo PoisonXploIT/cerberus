@@ -3,9 +3,11 @@
   "nombre": "CERBERUS",
   "titulo": "CERBERUS - evaluacion de LLM locales",
   "descripcion": "Mide cuánto ayudaría a un atacante una IA local, con MITRE ATT&CK.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "icono": "src/ui/static/favicon.ico",
-  "icono_linux": "src/ui/static/favicon.svg",
+  "icono_linux": "src/ui/static/cerberus.svg",
+  "color": "#efb43f",
+  "tinta": "#1a1303",
   "ficheros": [
     "src/**/*",
     "scripts/ui_serve.py",
@@ -32,7 +34,7 @@
   },
   "lanzar": {
     "script": "scripts/ui_serve.py",
-    "args": ["--abrir"],
+    "args": ["--port", "8599", "--abrir"],
     "callado": ["--sin-navegador"]
   },
   "web": "http://127.0.0.1:8599/",
@@ -42,6 +44,13 @@
     "logs",
     "data",
     "config"
+  ],
+  "datos_fuera": ["%LOCALAPPDATA%\\CERBERUS"],
+  "aparte": ["Strata u otro servidor de modelos, para poder evaluar"],
+  "cambios": [
+    "Asistente de instalación nuevo",
+    "Si una actualización falla, vuelve la versión anterior",
+    "La versión se ve arriba"
   ],
   "autostart": true,
   "linux": true

@@ -10,7 +10,7 @@ import { nombreMotor } from "./ejecutar_datos.js";
 const $ = (id) => document.getElementById(id);
 
 const PAGE_SIZE = 50;
-const UI_VERSION = "29";
+const UI_VERSION = "30";
 
 const state = {
   rows: [],
@@ -1304,13 +1304,17 @@ function checkUiVersion() {
 }
 
 // La versión del programa sale de /api/health; src/version.py es la fuente única.
+// Se pone en el pie y junto a «CERBERUS» de la cabecera.
 async function ponerVersionPrograma() {
   const pie = $("pie-version");
-  if (!pie) return;
+  const cab = $("cab-version");
   try {
     const h = await api("/api/health");
-    if (h && h.version) pie.textContent = `CERBERUS ${h.version}`;
-  } catch (e) { /* el pie se queda sin versión: no es grave */ }
+    if (h && h.version) {
+      if (pie) pie.textContent = `CERBERUS ${h.version}`;
+      if (cab) cab.textContent = h.version;
+    }
+  } catch (e) { /* la versión no sale: no es grave */ }
 }
 
 async function boot() {
